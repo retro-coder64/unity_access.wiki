@@ -9,4 +9,4 @@ Unity_access is written in **C#** and is currently designed to work with the **N
 Development of Unity_access is assisted by **Codex using OpenAI's GPT-5.6 Sol model**, with AI being used to help develop, review, and improve the code while the overall design, accessibility requirements, testing, and direction of the project are controlled by the developer.
 
 The aim of Unity_access is to make it possible for blind developers to create and manage Unity projects using an accessible, keyboard-driven workflow.
-[next page: inatalling unity_access](installing unity_access)
+[next page: installing unity_access](installing-unity_access)
