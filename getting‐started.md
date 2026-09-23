@@ -1,14 +1,12 @@
-This guide will introduce unity_access and teach you how to use it the first time. 
-This assumes that you have already installed unity access. If you haven't following the instructions on the [installing unity_access page](installing-unity_access)
-Unity_access provides a keyboard first navigation approach to allow blind developers the best experience possible. 
-## opening the unity_access menu. 
-before you start using unity_access, you must open the menu. The menu is the central point of access for all features. 
-Note: some pannels have keyboard shortcuts to them. This will be covered later. 
-To open the menu press ctrl+u. 
-If that does not work: 
-** first check that the editor is in game view. 
-** if that does not work press ctrl+f. 
-once you are in the file menu press esc to exit to the menu bar. 
-Then use the arrow keys until the screenreader speaks "unity_access" 
-Once it has done that, press down arrow to enter the menu. The screen reader should start anouncing options.
-** if all options still fail check that unity_access is correctly installed and that your unity version is supported. 
+This page aims to teach you the fundermentals of unity_access. It is not an indepth look at everything, just the key concepts to get you started. 
+## prerequizits 
+1. ensure NVDA is running. 
+2. make sure that you have unity 6.3 LTS installed. 
+3. ensure you have unity_access installed. If you haven't yet [install it](installing-unity_access)
+## creating a scene 
+One of the most fundermental concepts in unity is the scene. 
+A scene is where the logic of the game is.
+some examples include: a level, game over and a title. 
+to create a scene in unity_access press ctrl+n. This will open a menu where you can use the arrow keys to select a scene template. 
+After you have selected your scene template and it has opened, it is best to save it. 
+to do this, press ctrl+f and then navigate to save scene. Give it any name you like and ensure that it is in the right folder then press save. 
