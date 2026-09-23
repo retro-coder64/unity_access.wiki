@@ -10,7 +10,8 @@ git clone https://github.com/retro-coder64/unity_access.git
 3. paste the editor folder into your project's "/Assets" directory. 
 4. open your project through unity Hub. It is recommended that you open your project after placing the editor folder. This is to ensure that all code compiles correctly and there are no errors. 
 5. check the installation was successful. once you have opened your project press alt+u to open the unity_access menu (make sure your in game view first.) 
+Your screen reader should anounce "unity_access"
 
 Once the installation is successful, you can get started with unity_access. 
 
-[next page: getting started](getting-started]
+[next page: getting started](getting-started)
