@@ -1,5 +1,5 @@
 
-<img width="1254" height="1254" alt="the unity_access logo, featuring a u and an A made out of interconnected dots with the braille letres U and A inside them." src="https://github.com/user-attachments/assets/c5c10844-9966-4547-944e-18559b73bb64" />
+<img width="512" height="512" alt="the unity_access logo, featuring a u and an A made out of interconnected dots with the braille letres U and A inside them." src="https://github.com/user-attachments/assets/c5c10844-9966-4547-944e-18559b73bb64" />
 
 
 
