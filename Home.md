@@ -19,7 +19,6 @@ Development of Unity_access is assisted by **Codex using OpenAI's GPT-5.6 Sol mo
 The aim of Unity_access is to make it possible for blind developers to create and manage Unity projects using an accessible, keyboard-driven workflow.
 
  
-[watch the introduction to unity access to learn more.](https:raw.githubusercontent.com/wiki/retro-coder64/unity_access/videos/unity_access_introduction.mp4)
 
 [next page: installing unity_access](installing-unity_access)
 
