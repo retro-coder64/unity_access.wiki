@@ -4,3 +4,4 @@
 [getting started](getting-started)
 [hierarchy](hierarchy)
 [inspector](inspector)
+[console](console)
