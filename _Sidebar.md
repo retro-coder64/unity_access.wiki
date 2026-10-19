@@ -5,3 +5,4 @@
 [hierarchy](hierarchy)
 [inspector](inspector)
 [console](console)
+[assets](assets-viewer)
