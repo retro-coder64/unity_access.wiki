@@ -6,3 +6,4 @@
 [inspector](inspector)
 [console](console)
 [assets](assets-viewer)
+[materials](material-window)
