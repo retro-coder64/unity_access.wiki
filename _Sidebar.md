@@ -3,3 +3,4 @@
 [installation](installing-unity_access)
 [getting started](getting-started)
 [hierarchy](hierarchy)
+[inspector](inspector)
