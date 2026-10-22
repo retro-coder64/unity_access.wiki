@@ -7,3 +7,5 @@
 [console](console)
 [assets](assets-viewer)
 [materials](material-window)
+[project settings](project-settings)
+[build profiles](build-profile)
